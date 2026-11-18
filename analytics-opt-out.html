@@ -1,0 +1,31 @@
+---
+layout: null
+permalink: /analytics-opt-out/
+sitemap: false
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Exclude this browser from Analytics | {{ site.title }}</title>
+  <link rel="stylesheet" href="{{ '/css/main.css' | relative_url }}">
+  <script defer src="{{ '/assets/analytics.js' | relative_url }}"></script>
+</head>
+<body>
+  <main class="page-content wrap">
+    <h1>Exclude this browser from Analytics</h1>
+    <p id="analytics-preference-status" role="status"></p>
+    <noscript><p>Analytics is off while JavaScript is disabled.</p></noscript>
+    <p>Open this page in each browser you use to visit the site. Reopen it if you clear site data.</p>
+    <details id="past-visits" hidden>
+      <summary>Match earlier visits in Google Analytics</summary>
+      <p>In GA4’s User explorer, look for this browser’s device ID and count its earlier page views. This ID is displayed only in this browser.</p>
+      <code id="analytics-device-id"></code>
+    </details>
+    <p><button type="button" id="resume-analytics" hidden>Count my visits again</button></p>
+    <p><a href="{{ '/' | relative_url }}">Return to the site</a></p>
+  </main>
+</body>
+</html>
